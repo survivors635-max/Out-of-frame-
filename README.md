@@ -1,4 +1,4 @@
-# Out-of-frame
+9# Out-of-frame
 
 name of Project: Out-of-frame
 
@@ -20,7 +20,7 @@ Mona Mahmoud Mohamed Elsebaey
 (Storyboarding, AI Image Generation )
 
 Aya Esmail ElSherbiny Ahmed
-(AI Video Generation, Video Editing )
+(Video Editing )
 
 Aya Mohamed Mahmoud Ibrahem 
 (Sound Design, Final Film Production )
